@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Assess — PURGO</title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        <header class="topbar">
+            <a class="logo" href="index.html">PUR<span>GO</span></a>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="kit.html">The Kit</a>
+                <a href="assessment.html">Assess</a>
+                <a href="care.html">Care Guide</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <a class="nav-cta" href="assessment.html">Check your device ↗</a>
+        </header>
+        <main class="container">
+            <section class="hero">
+                <div>
+                    <span class="eyebrow">Step 01 / Before you clean</span>
+                    <h1>Assess.<br><em>Don't assume.</em></h1>
+                    <p>Use this simple demo assessment to identify a safer direction. It is not a technical diagnostic and cannot certify that a device is safe to open.</p>
+                </div>
+                <div class="visual">
+                    <div class="orb"></div>
+                    <div class="float-tag">ASSESSMENT // SAFETY FIRST</div>
+                    <div class="device">
+                        <div class="screen">
+                            <svg viewBox="0 0 250 100" fill="none" stroke="#46d9f4" stroke-width="3">
+                                <path d="M125 10L210 85H40Z"/>
+                                <path d="M125 35v25M125 72v3"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="section">
+                <div class="quiz">
+                    <span class="eyebrow">Quick check · Demo</span>
+                    <h2>What's your situation?</h2>
+                    <form id="assessment">
+                        <label for="deviceType">Device type</label>
+                        <select id="deviceType">
+                            <option value="laptop">Laptop</option>
+                            <option value="desktop">Desktop PC</option>
+                            <option value="other">Other / unsure</option>
+                        </select>
+                        <label for="deviceAge">Device age</label>
+                        <select id="deviceAge">
+                            <option value="recent">Newer device (under 3 years)</option>
+                            <option value="older">Older device (3+ years)</option>
+                            <option value="unknown">Not sure</option>
+                        </select>
+                        <label for="issue">What do you need help with?</label>
+                        <select id="issue">
+                            <option value="dust">Dust or airflow concern</option>
+                            <option value="external">External surface / keyboard / screen</option>
+                            <option value="noise">Fan noise, overheating or performance issue</option>
+                            <option value="damage">Damage, liquid or unusual behaviour</option>
+                        </select>
+                        <button class="btn" type="submit">See recommendation ↗</button>
+                    </form>
+                    <div class="result" id="result">
+                        <h3 id="resultTitle"></h3>
+                        <p id="resultText"></p>
+                        <a href="contact.html" class="btn secondary">Find support / contact PURGO</a>
+                    </div>
+                </div>
+            </section>
+            <section class="section">
+                <div class="callout">
+                    <strong>Important:</strong> This demo uses broad, conservative recommendations. It does not give model-specific disassembly instructions. For internal cleaning, damage, unusual heat, or a device under warranty, consult the manufacturer's guidance or a qualified technician.
+                </div>
+            </section>
+        </main>
+        <footer class="footer">
+            <strong>PURGO / TECH-CARE SYSTEM</strong>
+            <span>Don't Guess. Assess. Or Let Us Clean.</span>
+            <span>© PURGO concept brand</span>
+        </footer>
+        <script src="script.js"></script>
+    </body>
+</html>
